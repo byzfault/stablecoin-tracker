@@ -1,11 +1,6 @@
 {
  "credit_log": [
   {
-   "at": "2026-11-08T13:16:25+00:00",
-   "error": "POST /query/8425636/execute failed after 3 attempts: 400 Client Error: Bad Request for url: https://api.dune.com/api/v1/query/8425636/execute",
-   "executed": false
-  },
-  {
    "at": "2026-11-09T16:06:53+00:00",
    "error": "POST /query/8425636/execute failed after 3 attempts: 400 Client Error: Bad Request for url: https://api.dune.com/api/v1/query/8425636/execute",
    "executed": false
@@ -147,6 +142,11 @@
   },
   {
    "at": "2026-12-08T18:10:32+00:00",
+   "error": "402 from /query/8425636/results \u2014 check DUNE_API_KEY and the plan's credit balance: {\"error\":\"This request needs more credits than your Dune plan has left for this billing period. See your usage and extra credits limit in your plan settings on dune.com, or the plans at https://dune.c",
+   "executed": false
+  },
+  {
+   "at": "2026-12-09T20:44:26+00:00",
    "error": "402 from /query/8425636/results \u2014 check DUNE_API_KEY and the plan's credit balance: {\"error\":\"This request needs more credits than your Dune plan has left for this billing period. See your usage and extra credits limit in your plan settings on dune.com, or the plans at https://dune.c",
    "executed": false
   }
