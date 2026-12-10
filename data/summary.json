@@ -1,21 +1,21 @@
 {
- "as_of": 1796774400,
- "change_30d": -9763823973,
- "change_30d_pct": -3.37,
- "fetched_at": "2026-12-09T20:44:14+00:00",
+ "as_of": 1796860800,
+ "change_30d": -8363531267,
+ "change_30d_pct": -2.89,
+ "fetched_at": "2026-12-10T22:29:28+00:00",
  "peg_type": "peggedUSD",
  "source_name": "DefiLlama",
  "source_url": "https://stablecoins.llama.fi",
  "top_chain": {
   "name": "Ethereum",
-  "share_pct": 46.04,
-  "supply": 128373521058
+  "share_pct": 46.07,
+  "supply": 128380794097
  },
  "top_issuer": {
   "name": "USDT",
-  "share_pct": 60.98,
-  "supply": 172330534556
+  "share_pct": 60.97,
+  "supply": 172236555769
  },
- "total_supply": 280198155528,
+ "total_supply": 280755265133,
  "update_cadence": "daily"
 }
